@@ -1,0 +1,12 @@
+filters:
+  and:
+    - file.inFolder("field")
+views:
+  - type: map
+    name: Places
+    coordinates: note.location
+    markerColor: note.color
+    mapHeight: 420
+    order:
+      - file.name
+      - note.location

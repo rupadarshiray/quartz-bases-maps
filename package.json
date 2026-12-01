@@ -1,0 +1,12 @@
+{
+  "name": "quartz-bases-maps",
+  "version": "0.1.0",
+  "description": "Map view for Obsidian Bases on Quartz v5",
+  "type": "module",
+  "main": "./dist/index.js",
+  "exports": {".": "./dist/index.js"},
+  "files": ["dist", "README.md"],
+  "scripts": {"build": "node build.mjs", "test": "node --test test/*.test.mjs"},
+  "peerDependencies": {"@quartz-community/bases-page": "*", "preact": "^10.0.0"},
+  "quartz": {"name": "quartz-bases-maps", "category": ["component"], "defaultOptions": {"height": 420, "coordinateProperty": "location"}}
+}
